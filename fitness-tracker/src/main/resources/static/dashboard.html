@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FitTrack — Dashboard</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+</head>
+<body>
+<div class="app-shell">
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <main class="main-content">
+        <div class="topbar">
+            <div>
+                <h2 id="greeting">Welcome back 👋</h2>
+                <p class="date-label" id="dateLabel"></p>
+            </div>
+        </div>
+
+        <div class="stats-grid" id="statsGrid"></div>
+
+        <div class="grid-2">
+            <div class="card">
+                <div class="card-header"><h3>Calories Burned — Last 7 Days</h3></div>
+                <canvas id="caloriesChart" height="220"></canvas>
+            </div>
+            <div class="card">
+                <div class="card-header"><h3>Exercise Breakdown</h3></div>
+                <canvas id="breakdownChart" height="220"></canvas>
+            </div>
+        </div>
+
+        <div class="grid-2">
+            <div class="card">
+                <div class="card-header"><h3>Weight Trend</h3></div>
+                <canvas id="weightChart" height="220"></canvas>
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <h3>Active Goals</h3>
+                    <a href="goals.html" class="btn btn-outline btn-sm">View all</a>
+                </div>
+                <div id="goalsList"></div>
+            </div>
+        </div>
+    </main>
+</div>
+
+<script src="js/api.js"></script>
+<script src="js/dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FitTrack — Training & Videos</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app-shell">
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <main class="main-content">
+        <div class="topbar">
+            <div>
+                <h2>Training & Videos</h2>
+                <p class="date-label">Personalized gym training sessions and fitness video resources</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-header"><h3>Recommended Training Programs</h3></div>
+            <div id="plansWrap"></div>
+        </div>
+
+        <div class="card">
+            <div class="card-header"><h3>Fitness Video Library</h3></div>
+            <p style="color:var(--gray); font-size:13px; margin-bottom:16px;">Curated topics to search on YouTube — tap any card to open trainer-led videos on that subject.</p>
+            <div class="video-grid" id="videoGrid"></div>
+        </div>
+    </main>
+</div>
+
+<script src="js/api.js"></script>
+<script src="js/training.js"></script>
+</body>
+</html>
